@@ -1,0 +1,21 @@
+{
+  "name": "project_2",
+  "version": "1.0.0",
+  "description": "A beautiful, modern, and simple index page built with HTML, CSS, and Vanilla JavaScript.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuraliaathirah-spec/project_2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nuraliaathirah-spec/project_2/issues"
+  },
+  "homepage": "https://github.com/nuraliaathirah-spec/project_2#readme"
+}
